@@ -1,0 +1,3 @@
+#24004a
+footer    {new Date().getFullYear()} {site.owner}
+.profile-img{flex-shrink: 0;max-width: none;width: 85vw; object-position: top center; height: min(80vw, 400px); width: min(80vw, 400px);width:500px;height:500px;border-radius: 50%;object-fit:cover;border:6px solid rgba(255,255,255,0.03);box-shadow:0 8px 24px rgba(0,0,0,0.45)} 
